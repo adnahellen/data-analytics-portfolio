@@ -46,6 +46,6 @@ Identified inefficiencies in the quote generation process and reduced turnaround
 ---
 
 ## Contact
-LinkedIn: (your link)
+LinkedIn: linkedin.com/in/adna-silva
 
-Email: (your email)
+Email: adna.hellen@hotmail.com
